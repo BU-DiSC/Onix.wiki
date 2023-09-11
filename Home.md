@@ -12,7 +12,7 @@
 - Review existing literature on LSM-based databases, RocksDB, and parameter optimization techniques.
 - Identify key parameters that impact database performance.
 
-**3. Data Generation and Preprocessing (1 week)**
+**3. Data Generation and Preprocessing (2 week)**
 
 - Develop a Python program to generate a representative database.
 - Ensure the generated data includes a variety of workloads and access patterns.
@@ -38,12 +38,12 @@
 - Develop an interface for real-time parameter adjustments.
 - Ensure the system can self-optimize based on performance metrics.
 
-**7. Database Benchmarking Framework (2 weeks)**
+**7. Database Benchmarking Framework (3 weeks)**
 
 - Develop a comprehensive benchmarking framework - we need to focus on latency and throughput.
 - Include various workloads, scalability tests, and performance metrics.
 
-**8. Experimental Evaluation (1 week)**
+**8. Experimental Evaluation (2 weeks)**
 
 - Conduct extensive experiments using the generated database.
 - Compare the performance of the optimized database against default settings.
