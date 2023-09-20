@@ -24,6 +24,10 @@
 - Implement a profiling mechanism to identify critical parameters that impact performance.
 - Analyze the collected data to identify key parameters.
 
+**5. Interface design (2 weeks)**
+- the interface should run rocksdb in the background and collect performance metrics
+- run another process parallely to dynamically tune parameters based on the performance metrics   
+
 **5. Optimization Strategy Design (4 weeks)**
 
 - Define the optimization problem - cost model
