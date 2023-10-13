@@ -1,8 +1,9 @@
 | Dates | Progress | 
 | ------|----------|
-| 6-13 Sep | <ul> <li>Literature review </li> <li> Data generator</li></ul> |
-| 13-20 Sep | Working to build the interface |
-| 20-27 Sep | Grace Hopper Conference |
-| 27 Sep-4 Oct | <ul><li>Dynamic/live graphs from performance metrics</li><li>Separate thread to continuously listen for tuning parameters</li></ul> |
+| 6 - 13 Sep | <ul> <li>Literature review </li> <li> Data generator</li></ul> |
+| 13 - 20 Sep | Working to build the interface |
+| 20 - 27 Sep | Grace Hopper Conference |
+| 27 Sep - 4 Oct | <ul><li>Dynamic/live graphs from performance metrics</li><li>Separate thread to continuously listen for tuning parameters</li></ul> |
+| 4 - 11 Oct | <ul><li>CMakeLists</li><li>tie the pipeline together</li><li>code cleanup</li></ul> |
 
 [Full Progress Report](https://docs.google.com/document/d/1xlw4vqMFuNIrLcTh5R1A1dY35MMmsIbuiH69eMypCFg/edit?usp=sharing)
