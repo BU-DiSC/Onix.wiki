@@ -7,5 +7,6 @@
 | 4 - 11 Oct | <ul><li>CMakeLists</li><li>tie the pipeline together</li><li>code cleanup</li></ul> |
 | 11 - 18 Oct | separate the tuning thread and workload thread |
 | 18 - 25 Oct | shared memory - for IPC between tuning interface and tuning params processes |
+| 25 Oct - 1 Nov | establish IPC between tuning_params.cc(tune rocksdb) and calculating_params.py(output from mlos) - used named pipes|
 
 [Full Progress Report](https://docs.google.com/document/d/1xlw4vqMFuNIrLcTh5R1A1dY35MMmsIbuiH69eMypCFg/edit?usp=sharing)
