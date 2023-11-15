@@ -9,6 +9,8 @@
 | 18 - 25 Oct | shared memory - for IPC between tuning interface and tuning params processes |
 | 25 Oct - 1 Nov | establish IPC between tuning_params.cc(tune rocksdb) and calculating_params.py(output from mlos) - used named pipes|
 | 1 - 8 Nov | <ul><li>Performance Graph correction</li><li>Workload modification</li><li>Integrate MLOS</li><li>Draft Thesis Proposal</li></ul>|
+| 8 - 15 Nov | <ul><li>Establish communication between tune parameters and MLOS to signal tuning complete</li><li>performance_graph modification</li><li>Reduce Range workload</li></ul>|
+
 
 [Full Progress Report](https://docs.google.com/document/d/1xlw4vqMFuNIrLcTh5R1A1dY35MMmsIbuiH69eMypCFg/edit?usp=sharing)
 
