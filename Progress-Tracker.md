@@ -10,7 +10,9 @@
 | 25 Oct - 1 Nov | establish IPC between tuning_params.cc(tune rocksdb) and calculating_params.py(output from mlos) - used named pipes|
 | 1 - 8 Nov | <ul><li>Performance Graph correction</li><li>Workload modification</li><li>Integrate MLOS</li><li>Draft Thesis Proposal</li></ul>|
 | 8 - 15 Nov | <ul><li>Establish communication between tune parameters and MLOS to signal tuning complete</li><li>performance_graph modification</li><li>Reduce Range workload</li></ul>|
-
+| 15 - 22 Nov | Restart workload in case of bad values for parameters|
+| 22 - 29 Nov | Thanksgiving Recess|
+| 29 Nov - 6 Dec | Handle background jobs when restarting the database because of bad values</li>|
 
 [Full Progress Report](https://docs.google.com/document/d/1xlw4vqMFuNIrLcTh5R1A1dY35MMmsIbuiH69eMypCFg/edit?usp=sharing)
 
