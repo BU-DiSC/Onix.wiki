@@ -15,6 +15,10 @@
 | 29 Nov - 6 Dec | Handle background jobs when restarting the database because of bad values</li>|
 | Final Exams + Winter break | |
 | 11 - 18 Jan| Restructure pipeline to handle intermittent failures during db restart |
+| 18 - 25 Jan| Add multiple tuning parameters |
+| 25 Jan - 1 Feb| Integrate different parameter types - Numeric, Categorical, Float |
+| 1 - 8 Feb| Bug fixes(dtype bug fix for pandas) |
+| 8 - 15 Feb| Setup project on Artemis machine |
 
 [Full Progress Report](https://docs.google.com/document/d/1xlw4vqMFuNIrLcTh5R1A1dY35MMmsIbuiH69eMypCFg/edit?usp=sharing)
 
