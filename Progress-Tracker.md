@@ -19,6 +19,7 @@
 | 25 Jan - 1 Feb| Integrate different parameter types - Numeric, Categorical, Float |
 | 1 - 8 Feb| Bug fixes(dtype bug fix for pandas) |
 | 8 - 15 Feb| Setup project on Artemis machine |
+| 15 - 22 Feb| <ul><li>Bug Fix - write stalls</li><li>Run basic experiments</li> |
 
 [Full Progress Report](https://docs.google.com/document/d/1xlw4vqMFuNIrLcTh5R1A1dY35MMmsIbuiH69eMypCFg/edit?usp=sharing)
 
