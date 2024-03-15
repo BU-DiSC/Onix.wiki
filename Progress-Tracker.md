@@ -22,6 +22,7 @@
 | 15 - 22 Feb| <ul><li>Bug Fix - write stalls</li><li>Run basic experiments</li> |
 | 22 - 29 Feb| Experiments - continued |
 | 29 Feb - 7 Mar| <ul><li>separate dynamic option setting via Options API and DbOptions API</li><li>Experiments(continued) - <ul><li>add evaluation phase</li><li>why do restarts happen?<li>throughput metrics</li></ul></li></ul> |
+| 7 - 14 Mar| <ul><li>change problem to maximize throughput</li><li>debug negative compaction score</li> |
 
 [Full Progress Report](https://docs.google.com/document/d/1xlw4vqMFuNIrLcTh5R1A1dY35MMmsIbuiH69eMypCFg/edit?usp=sharing)
 
